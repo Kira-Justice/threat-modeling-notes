@@ -6,7 +6,7 @@ A collection of concise, 30-minute threat modeling mini-projects analyzing every
 
 | # | Service / App Type | Focus Areas | File |
 |---|-------------------|-------------|------|
-| 1 | Discord-Style Chat App | Session security, real-time messaging APIs, access control | [`docs/chat-app-threat-model.md`](docs/chat-app-threat-model.md) |
+| 1 | Discord-Style Chat App | Session security, real-time messaging APIs, access control | [`docs/chat-app-threat-model.md`](chat-app-threat-model.md) |
 
 ---
 
